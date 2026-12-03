@@ -1,0 +1,5 @@
+Python 3.12.3 | Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39 | 5 runs per size
+
+ frames  median total s      min-max s  frames/s (median)  ingest s  rebuild s  visits  alerts
+   1000           0.013  0.012-0.015              77,585     0.006      0.006      80      16
+  10000           0.070  0.067-0.105             142,148     0.032      0.039     814     148

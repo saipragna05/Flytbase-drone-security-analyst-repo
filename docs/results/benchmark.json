@@ -1,0 +1,31 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+  "runs_per_size": 5,
+  "results": [
+    {
+      "frames": 1000,
+      "median_total_s": 0.012889043000001266,
+      "min_total_s": 0.012170488999998952,
+      "max_total_s": 0.014845385000000988,
+      "frames_per_s_median": 77585.27921738656,
+      "median_ingest_s": 0.00636873399999871,
+      "median_rebuild_s": 0.006411147000001449,
+      "visits": 80,
+      "alerts": 16,
+      "detections": 536
+    },
+    {
+      "frames": 10000,
+      "median_total_s": 0.07034943900000457,
+      "min_total_s": 0.0665838600000015,
+      "max_total_s": 0.10504121700000013,
+      "frames_per_s_median": 142147.54434643537,
+      "median_ingest_s": 0.0319664450000019,
+      "median_rebuild_s": 0.03927839199999994,
+      "visits": 814,
+      "alerts": 148,
+      "detections": 5096
+    }
+  ]
+}

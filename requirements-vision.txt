@@ -1,0 +1,8 @@
+# OPTIONAL: only the `vision` command needs these. `replay` and `ask` do not.
+opencv-python-headless
+pillow
+transformers
+huggingface_hub
+# For CPU-only inference install torch from the CPU index (much smaller download):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch

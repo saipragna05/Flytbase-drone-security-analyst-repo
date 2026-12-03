@@ -1,0 +1,4 @@
+# Only for running the tests and rebuilding the docs (diagram + PDF report).
+pytest
+matplotlib
+reportlab

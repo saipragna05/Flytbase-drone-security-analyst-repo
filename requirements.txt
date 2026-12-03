@@ -1,0 +1,4 @@
+# Core replay, search, events and alerts use only the Python standard library.
+# The packages below are needed ONLY for the LangChain tool (Milestone 3).
+langchain>=1.0
+langchain-anthropic>=1.0

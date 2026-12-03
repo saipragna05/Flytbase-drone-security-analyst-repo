@@ -1,0 +1,9 @@
+Sampled 4 frames from data/synthetic_test.mp4:
+  synthetic_test-f00005  t=0.500s
+  synthetic_test-f00015  t=1.500s
+  synthetic_test-f00025  t=2.500s
+  synthetic_test-f00035  t=3.500s
+exit=1
+
+VISION BLOCKED: Could not get model 'Salesforce/blip-image-captioning-base' from Hugging Face: LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+[Errno -2] Name or service not known  (huggingface.co, repeated retries)

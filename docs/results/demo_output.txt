@@ -1,0 +1,36 @@
+$ python -m drone_analyst replay
+Replay finished
+  new frames inserted      : 24
+  new detections inserted  : 22
+  visits (rebuilt)         : 4
+  alerts (rebuilt)         : 1
+Rows now in database: {'frames': 24, 'detections': 22, 'visits': 4, 'alerts': 1}
+
+$ python -m drone_analyst replay   (second run)
+Replay finished
+  new frames inserted      : 0
+  new detections inserted  : 0
+  visits (rebuilt)         : 4
+  alerts (rebuilt)         : 1
+Rows now in database: {'frames': 24, 'detections': 22, 'visits': 4, 'alerts': 1}
+
+$ python -m drone_analyst visits
+VIS-P-101-F0001  person P-101 at main_gate
+    2026-03-14 00:00:00 -> 2026-03-14 00:00:10 (10s)  frames: F0001, F0002, F0003
+VIS-P-102-F0004  person P-102 at main_gate
+    2026-03-14 00:01:00 -> 2026-03-14 00:01:45 (45s)  frames: F0004, F0005, F0006, F0007, F0008, F0009, F0010, F0011, F0012, F0013
+VIS-T-201-F0016  truck T-201 at garage
+    2026-03-14 12:00:00 -> 2026-03-14 12:00:20 (20s)  frames: F0016, F0017, F0018, F0019, F0020
+VIS-T-201-F0021  truck T-201 at garage
+    2026-03-14 15:30:00 -> 2026-03-14 15:30:15 (15s)  frames: F0021, F0022, F0023, F0024
+
+Visit counts per object:
+  P-101 (person): 1 visit(s)
+  P-102 (person): 1 visit(s)
+  T-201 (truck): 2 visit(s)
+
+$ python -m drone_analyst alerts
+ALERT ALR-P-102-F0010  [loitering]  2026-03-14 00:01:30
+    Person P-102 loitering at main gate for 30s (since 00:01:00)
+    supporting frames: F0004, F0005, F0006, F0007, F0008, F0009, F0010
+1 alert(s)

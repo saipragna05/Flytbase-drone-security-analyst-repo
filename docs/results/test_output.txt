@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/drone-analyst
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.13.0, anyio-4.16.0, langsmith-0.16.4
+collecting ... collected 25 items
+
+tests/test_events.py::test_truck_has_two_visits_across_nine_sightings PASSED [  4%]
+tests/test_events.py::test_brief_gate_pass_through_causes_no_alert PASSED [  8%]
+tests/test_events.py::test_loiterer_causes_exactly_one_alert_at_0001_30_on_f0010 PASSED [ 12%]
+tests/test_events.py::test_29_seconds_no_alert_but_exactly_30_alerts PASSED [ 16%]
+tests/test_events.py::test_long_stay_still_alerts_only_once PASSED       [ 20%]
+tests/test_events.py::test_long_stay_outside_alert_zone_does_not_alert PASSED [ 24%]
+tests/test_events.py::test_gap_longer_than_15s_splits_visits_but_15s_does_not PASSED [ 28%]
+tests/test_events.py::test_dwell_resets_after_leaving_so_two_short_stays_do_not_alert PASSED [ 32%]
+tests/test_events.py::test_moving_to_another_place_starts_a_new_visit PASSED [ 36%]
+tests/test_events.py::test_alert_frame_ids_are_json_round_trippable PASSED [ 40%]
+tests/test_replay_and_search.py::test_replay_twice_leaves_counts_unchanged PASSED [ 44%]
+tests/test_replay_and_search.py::test_search_by_object_id_and_by_label PASSED [ 48%]
+tests/test_replay_and_search.py::test_search_unknown_object_returns_nothing PASSED [ 52%]
+tests/test_replay_and_search.py::test_time_window_start_inclusive_end_exclusive PASSED [ 56%]
+tests/test_replay_and_search.py::test_time_window_without_object PASSED  [ 60%]
+tests/test_replay_and_search.py::test_frame_telemetry_is_stored PASSED   [ 64%]
+tests/test_tool.py::test_retrieve_truck_visits_plain_python PASSED       [ 68%]
+tests/test_tool.py::test_retrieve_gate_alert_plain_python PASSED         [ 72%]
+tests/test_tool.py::test_read_only_connection_cannot_write PASSED        [ 76%]
+tests/test_tool.py::test_direct_langchain_tool_invocation PASSED         [ 80%]
+tests/test_vision_store.py::test_stub_captions_are_stored_and_read_back_in_time_order PASSED [ 84%]
+tests/test_vision_store.py::test_rerunning_captioning_does_not_duplicate_rows PASSED [ 88%]
+tests/test_vision_store.py::test_list_captions_orders_by_clip_time_not_insert_order PASSED [ 92%]
+tests/test_vision_store.py::test_captions_are_separate_from_simulated_data PASSED [ 96%]
+tests/test_vision_store.py::test_replay_and_search_work_without_any_vision_or_langchain_packages PASSED [100%]
+
+============================== 25 passed in 0.62s ==============================
